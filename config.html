@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Configuração – Jalim Roteio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">📶</div>
+      <div>Jalim Roteio</div>
+    </div>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href='index.html'>Início</a>
+      <a href='config.html' style='background:#eef6ff;color:#0056b3'>Simulação</a>
+      <a href='logs.html'>Logs</a>
+      <a href='sobre.html'>Sobre</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    
+<section aria-labelledby="config-title">
+  <h2 id="config-title" style="margin:12px 0 18px;">Configuração do Roteador</h2>
+  <div class="grid grid-2">
+    <div class="card">
+      <div class="label">Parâmetros de rede</div>
+      <div class="field" style="margin-top:10px;">
+        <label class="label" for="ssid">SSID</label>
+        <input id="ssid" type="text" placeholder="Ex.: JalimRoteio_5G" />
+      </div>
+      <div class="field">
+        <label class="label" for="senha">Senha</label>
+        <input id="senha" type="password" placeholder="Mín. 8 caracteres" />
+      </div>
+      <div class="row">
+        <div class="field">
+          <label class="label" for="ip">IP do Roteador</label>
+          <input id="ip" type="text" placeholder="192.168.0.1" />
+        </div>
+        <div class="field">
+          <label class="label" for="mask">Máscara</label>
+          <input id="mask" type="text" placeholder="255.255.255.0" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label class="label" for="gw">Gateway padrão</label>
+          <input id="gw" type="text" placeholder="192.168.0.1" />
+        </div>
+        <div class="field">
+          <label class="label" for="dns">DNS</label>
+          <input id="dns" type="text" placeholder="8.8.8.8" />
+        </div>
+      </div>
+      <div class="actions" style="margin-top:18px;">
+        <a class="btn btn-primary" href="visual.html">Aplicar Configurações →</a>
+        <a class="btn btn-secondary" href="config.html">Restaurar Padrões</a>
+      </div>
+    </div>
+    <aside class="card" aria-label="Status do roteador">
+      <div class="label">Status</div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;">
+        <div class="status"><span class="dot"></span> Conectado</div>
+        <div style="font-weight:700;color:var(--primary-600);">Wi‑Fi 5G</div>
+      </div>
+      <div class="label" style="margin-top:18px;">Resumo</div>
+      <ul style="margin:8px 0 0 18px;color:var(--muted);line-height:1.8;">
+        <li>SSID: <strong>JalimRoteio_5G</strong></li>
+        <li>IP: <strong>192.168.0.1</strong></li>
+        <li>Máscara: <strong>255.255.255.0</strong></li>
+        <li>Clientes: <strong>3</strong></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+    <footer>© <span id="y"></span> Jalim Roteio • Simulador de Roteador</footer>
+  </main>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

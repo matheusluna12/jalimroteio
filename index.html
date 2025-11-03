@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Início – Jalim Roteio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">📶</div>
+      <div>Jalim Roteio</div>
+    </div>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href='index.html' style='background:#eef6ff;color:#0056b3'>Início</a>
+      <a href='config.html'>Simulação</a>
+      <a href='logs.html'>Logs</a>
+      <a href='sobre.html'>Sobre</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    
+<section aria-labelledby="home-title">
+  <div class="hero">
+    <h1 id="home-title">Simule, aprenda e controle seu roteador virtual.</h1>
+    <p class="lead">Defina SSID, senha e IP; visualize a topologia e acompanhe eventos.</p>
+    <div class="actions" style="margin-top:18px;">
+      <a class="btn btn-primary" href="config.html">Iniciar Simulação →</a>
+      <a class="btn btn-secondary" href="sobre.html">Saiba mais</a>
+    </div>
+  </div>
+  <div class="grid" style="margin-top:24px;grid-template-columns:repeat(3,1fr)">
+    <div class="card"><h3>Configuração rápida</h3><p class="lead">SSID, senha e endereçamento em um painel.</p></div>
+    <div class="card"><h3>Topologia visual</h3><p class="lead">Dispositivos conectados e fluxo de pacotes.</p></div>
+    <div class="card"><h3>Logs claros</h3><p class="lead">Eventos do sistema e exportação.</p></div>
+  </div>
+</section>
+
+    <footer>© <span id="y"></span> Jalim Roteio • Simulador de Roteador</footer>
+  </main>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sobre – Jalim Roteio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">📶</div>
+      <div>Jalim Roteio</div>
+    </div>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href='index.html'>Início</a>
+      <a href='config.html'>Simulação</a>
+      <a href='logs.html'>Logs</a>
+      <a href='sobre.html' style='background:#eef6ff;color:#0056b3'>Sobre</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    
+<section aria-labelledby="sobre-title">
+  <div class="grid" style="grid-template-columns:1.2fr .8fr;">
+    <div class="hero">
+      <h2 id="sobre-title">Sobre o Jalim Roteio</h2>
+      <p class="lead">O Jalim Roteio é um simulador educacional de roteadores feito para apoiar estudantes de redes no aprendizado de DHCP, NAT e endereçamento IP. Este front‑end é um protótipo visual em HTML/CSS, pronto para integração futura.</p>
+      <div class="actions" style="margin-top:12px;">
+        <a class="btn btn-primary" href="config.html">Começar a Simular</a>
+        <a class="btn btn-secondary" href="index.html">Voltar ao Início</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="label">Créditos</div>
+      <ul style="margin:12px 0 0 18px;line-height:1.8;color:var(--muted);">
+        <li>Projeto: <strong>Jalim Roteio – Simulador de Roteador</strong></li>
+        <li>Layout: <strong>Desktop 1440×1024</strong></li>
+        <li>Paleta: Primária <strong>#007BFF</strong>, Secundária <strong>#5BC0FF</strong></li>
+        <li>Tipografia: <strong>Poppins</strong> (títulos) e <strong>Inter</strong> (texto)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    <footer>© <span id="y"></span> Jalim Roteio • Simulador de Roteador</footer>
+  </main>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logs – Jalim Roteio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">📶</div>
+      <div>Jalim Roteio</div>
+    </div>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href='index.html'>Início</a>
+      <a href='config.html'>Simulação</a>
+      <a href='logs.html' style='background:#eef6ff;color:#0056b3'>Logs</a>
+      <a href='sobre.html'>Sobre</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    
+<section aria-labelledby="logs-title">
+  <h2 id="logs-title" style="margin:12px 0 18px;">Logs do Sistema</h2>
+  <div class="card">
+    <table role="table" aria-label="Logs">
+      <thead><tr><th>Hora</th><th>Evento</th><th>IP</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>10:14:22</td><td>Dispositivo conectado (Notebook)</td><td>192.168.0.10</td><td><span class="tag ok">OK</span></td></tr>
+        <tr><td>10:15:03</td><td>IP atribuído via DHCP</td><td>192.168.0.11</td><td><span class="tag ok">OK</span></td></tr>
+        <tr><td>10:16:47</td><td>Queda momentânea de sinal</td><td>—</td><td><span class="tag warn">AVISO</span></td></tr>
+        <tr><td>10:18:09</td><td>Falha de autenticação (senha incorreta)</td><td>—</td><td><span class="tag err">ERRO</span></td></tr>
+      </tbody>
+    </table>
+    <div class="actions" style="margin-top:16px;justify-content:space-between;">
+      <a class="btn btn-secondary" href="visual.html">← Voltar à Visualização</a>
+      <a class="btn btn-primary" href="config.html">Nova Simulação</a>
+    </div>
+  </div>
+</section>
+
+    <footer>© <span id="y"></span> Jalim Roteio • Simulador de Roteador</footer>
+  </main>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
